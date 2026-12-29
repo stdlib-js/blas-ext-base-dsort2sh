@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-04)
+## Unreleased (2026-12-29)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`772d617`](https://github.com/stdlib-js/stdlib/commit/772d6178dec73d047b34007ab13e8c1581578482) - use stride to validate input arrays [(#17983)](https://github.com/stdlib-js/stdlib/pull/17983)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`772d617`](https://github.com/stdlib-js/stdlib/commit/772d6178dec73d047b34007ab13e8c1581578482) - **fix:** use stride to validate input arrays [(#17983)](https://github.com/stdlib-js/stdlib/pull/17983) _(by Deepanshu-Mehta)_
 -   [`66f69b6`](https://github.com/stdlib-js/stdlib/commit/66f69b6a7b81b28dce3b9b155a9d5fa4379184c0) - **bench:** fix data generation in `blas/ext/base` sort benchmarks [(#15512)](https://github.com/stdlib-js/stdlib/pull/15512) _(by JoyBoy)_
 -   [`7ae11bc`](https://github.com/stdlib-js/stdlib/commit/7ae11bca9e05607a14425d165dfed57584b880b8) - **chore:** clean-up [(#13834)](https://github.com/stdlib-js/stdlib/pull/13834) _(by Philipp Burckhardt)_
 -   [`91a6a85`](https://github.com/stdlib-js/stdlib/commit/91a6a85ebfca1036a0123648aa5165900c1cc74a) - **docs:** fix offset parameter wording in multi-offset READMEs [(#12243)](https://github.com/stdlib-js/stdlib/pull/12243) _(by Philipp Burckhardt, Athan Reines)_
@@ -28,9 +39,10 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Deepanshu-Mehta
 -   JoyBoy
 -   Karan Anand
 -   Philipp Burckhardt
